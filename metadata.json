@@ -1,0 +1,6 @@
+{
+  "name": "ทะเบียนบ้าน",
+  "description": "แอปจัดเก็บข้อมูลทะเบียนบ้านและสมาชิกในครอบครัว รองรับหลายทะเบียนบ้านและสมาชิกไม่จำกัดจำนวน พร้อมซิงค์ข้อมูลอย่างปลอดภัยบนคลาวด์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
